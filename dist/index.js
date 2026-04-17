@@ -1,0 +1,11 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const stringUtils_1 = require("./stringUtils");
+const arrayUtils_1 = require("./arrayUtils");
+const mathUtils_1 = require("./mathUtils");
+const logger_1 = require("./logger");
+const logger = new logger_1.Logger();
+logger.log((0, stringUtils_1.capitalize)("sundar"));
+logger.log((0, stringUtils_1.reverse)("typescript"));
+logger.log((0, arrayUtils_1.removeDuplicates)([1, 2, 2, 3]).toString());
+logger.log((0, mathUtils_1.sum)(10, 20, 30).toString());
