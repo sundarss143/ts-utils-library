@@ -19,6 +19,8 @@ This project includes reusable utility functions for strings, arrays, math opera
 
 ---
 
+'''
+
 ## 📁 Project Structure
 
 ts-utils-library/
@@ -34,6 +36,7 @@ ts-utils-library/
 │── tsconfig.json
 │── README.md
 
+'''
 ---
 
 ## 🛠️ Tech Stack
